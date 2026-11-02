@@ -37,8 +37,6 @@ services:
       MARIADB_DATABASE: ${TLBOT_DB}
       MARIADB_USER: ${USER_DB}
       MARIADB_PASSWORD: ${PASS_DB}
-    ports:
-      - "${PORT_DB}:3306"
     volumes:
       - db_data:/var/lib/mysql
       - ./infrastructure/mysql/init-db.sql:/docker-entrypoint-initdb.d/init-sql.sql
